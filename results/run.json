@@ -1,0 +1,28 @@
+{
+  "seed": 20261216,
+  "rng": "NumPy default_rng / PCG64",
+  "repeats": 2000,
+  "conditions": 24,
+  "shots_per_setting": [
+    64,
+    256,
+    4096
+  ],
+  "total_pairs": 282624000,
+  "beta_deg": 45.0,
+  "visibility": [
+    0.6,
+    0.7071067811865475,
+    0.8,
+    1.0
+  ],
+  "sources": [
+    "bell",
+    "mixture"
+  ],
+  "alpha": 0.05,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "simulated": true
+}
